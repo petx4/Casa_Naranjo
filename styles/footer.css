@@ -1,0 +1,82 @@
+/* Rodapé */
+.rodape {
+  margin-top: 88px;
+  padding: 84px 29px 92px 28px;
+  background: var(--bege);
+  border: 1px solid var(--green-200);
+  border-bottom: 0;
+  border-radius: var(--raio) var(--raio) 0 0;
+}
+
+.rodape__colunas {
+  display: grid;
+  grid-template-columns: 470px 470px auto;
+  padding: 0 12px 12px;
+  border-bottom: 1px solid var(--green-100);
+}
+
+.rodape__marca .logo {
+  gap: 9px;
+}
+
+.rodape__marca p {
+  max-width: 302px;
+  margin-top: 6px;
+}
+
+.rodape__coluna {
+  padding-top: 11px;
+}
+
+.rodape__titulo {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 26px;
+  color: var(--texto);
+}
+
+.rodape__coluna address {
+  font-style: normal;
+}
+
+.rodape__telefone {
+  color: var(--marrom-100);
+}
+
+
+.rodape__nav li + li {
+  margin-top: 4px;
+}
+
+.rodape__nav a:hover {
+  color: var(--marrom-100);
+}
+
+.rodape__coluna:last-child {
+  padding-top: 0;
+}
+
+
+@media (max-width: 1100px) {
+  .rodape__colunas {
+    grid-template-columns: 1.3fr 1fr auto;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 760px) {
+  .rodape {
+    padding: 48px 20px 56px;
+  }
+
+  .rodape__colunas {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-bottom: 28px;
+  }
+
+  .rodape__coluna,
+  .rodape__coluna:last-child {
+    padding-top: 0;
+  }
+}
