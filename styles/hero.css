@@ -1,0 +1,93 @@
+/* Hero — O que somos */
+.hero {
+  width: min(1101px, 100% - 48px);
+  margin: 87px auto 0;
+  display: grid;
+  grid-template-columns: minmax(0, 532px) minmax(0, 518px);
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero__texto {
+  padding-top: 0;
+}
+
+.hero__titulo {
+  margin-top: 34px;
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 52px;
+  line-height: 58px;
+  letter-spacing: -0.75px;
+  color: var(--texto);
+}
+
+.hero__descricao {
+  margin-top: 24px;
+}
+
+.hero__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 21px 0 0 16px;
+}
+
+/* Card da imagem */
+.hero__card {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 16px 20px;
+  background: var(--bege);
+  border: 1px solid var(--green-200);
+  border-radius: var(--raio-pill);
+}
+
+.hero__imagem {
+  width: 374px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  object-fit: cover;
+  border-radius: var(--raio);
+}
+
+.hero__legenda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.hero__horario {
+  color: var(--green-200);
+}
+
+@media (max-width: 980px) {
+  .hero {
+    grid-template-columns: 1fr;
+    margin-top: 48px;
+  }
+
+  .hero__card {
+    max-width: 518px;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero__titulo {
+    font-size: 38px;
+    line-height: 44px;
+  }
+
+  .hero__titulo br {
+    display: none;
+  }
+
+  .hero__acoes {
+    margin-left: 0;
+    gap: 16px;
+  }
+}
