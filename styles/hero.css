@@ -1,7 +1,6 @@
 /* Hero — O que somos */
 .hero {
-  width: min(1101px, 100% - 48px);
-  margin: 87px auto 0;
+  margin: 87px max(24px, calc(50% - 592px)) 0 max(24px, calc(50% - 509px));
   display: grid;
   grid-template-columns: minmax(0, 532px) minmax(0, 518px);
   justify-content: space-between;
