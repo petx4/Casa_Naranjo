@@ -1,0 +1,49 @@
+/* Faixa de serviços */
+.servicos {
+  margin-top: 16px;
+  background: var(--bege);
+  border-radius: var(--raio);
+}
+
+.servicos__lista {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 24px;
+  min-height: 45px;
+  padding: 10px 24px;
+}
+
+.servicos__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.servicos__item img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.servicos__separador {
+  color: var(--marrom-200);
+  font-size: 16px;
+}
+
+@media (max-width: 640px) {
+  .servicos__lista {
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px;
+  }
+
+  .servicos__separador {
+    display: none;
+  }
+
+  .servicos__item {
+    gap: 12px;
+  }
+}
