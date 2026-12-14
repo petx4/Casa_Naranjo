@@ -1,0 +1,103 @@
+/* O que entregamos */
+.entregamos {
+  margin-top: 27px;
+  padding: 21px 20px 17px;
+  background: var(--bege);
+  border-radius: var(--raio);
+}
+
+.entregamos__topo {
+  max-width: 670px;
+  padding-left: 4px;
+}
+
+.eyebrow {
+  display: block;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.5px;
+  color: var(--marrom-100);
+}
+
+.entregamos__topo .titulo-secao {
+  margin-top: 8px;
+}
+
+.entregamos__descricao {
+  margin-top: 8px;
+}
+
+.link-acao {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.3px;
+  color: var(--green-200);
+}
+
+.link-acao:hover {
+  text-decoration: underline;
+}
+
+.link-acao img {
+  width: 13px;
+  height: 14px;
+}
+
+/* Cards de pratos */
+.pratos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 27px;
+  margin-top: 24px;
+}
+
+.prato {
+  padding: 14px 17px 36px;
+  background: var(--white);
+  border: 1px solid var(--bege);
+  border-radius: var(--raio);
+}
+
+.prato__imagem {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--raio);
+}
+
+.prato__info {
+  padding: 32px 14px 0;
+}
+
+.prato__cabecalho {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.prato__preco {
+  flex-shrink: 0;
+  color: var(--marrom-100);
+}
+
+.prato__descricao {
+  margin-top: 9px;
+}
+
+@media (max-width: 1024px) {
+  .pratos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .pratos {
+    grid-template-columns: 1fr;
+  }
+}
